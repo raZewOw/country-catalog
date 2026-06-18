@@ -1,0 +1,523 @@
+[ {
+  "name" : "Fiji",
+  "symbol" : "FJ"
+}, {
+  "name" : "Tanzania",
+  "symbol" : "TZ"
+}, {
+  "name" : "Western Sahara",
+  "symbol" : "EH"
+}, {
+  "name" : "Canada",
+  "symbol" : "CA"
+}, {
+  "name" : "United States",
+  "symbol" : "US"
+}, {
+  "name" : "Kazakhstan",
+  "symbol" : "KZ"
+}, {
+  "name" : "Uzbekistan",
+  "symbol" : "UZ"
+}, {
+  "name" : "Papua New Guinea",
+  "symbol" : "PG"
+}, {
+  "name" : "Indonesia",
+  "symbol" : "ID"
+}, {
+  "name" : "Argentina",
+  "symbol" : "AR"
+}, {
+  "name" : "Chile",
+  "symbol" : "CL"
+}, {
+  "name" : "Democratic Republic of the Congo",
+  "symbol" : "CD"
+}, {
+  "name" : "Somalia",
+  "symbol" : "SO"
+}, {
+  "name" : "Kenya",
+  "symbol" : "KE"
+}, {
+  "name" : "Sudan",
+  "symbol" : "SD"
+}, {
+  "name" : "Chad",
+  "symbol" : "TD"
+}, {
+  "name" : "Haiti",
+  "symbol" : "HT"
+}, {
+  "name" : "Dominican Republic",
+  "symbol" : "DO"
+}, {
+  "name" : "Russia",
+  "symbol" : "RU"
+}, {
+  "name" : "Bahamas",
+  "symbol" : "BS"
+}, {
+  "name" : "Falkland Islands",
+  "symbol" : "FK"
+}, {
+  "name" : "Norway",
+  "symbol" : "NO"
+}, {
+  "name" : "Greenland",
+  "symbol" : "GL"
+}, {
+  "name" : "Timor-Leste",
+  "symbol" : "TL"
+}, {
+  "name" : "South Africa",
+  "symbol" : "ZA"
+}, {
+  "name" : "Lesotho",
+  "symbol" : "LS"
+}, {
+  "name" : "Mexico",
+  "symbol" : "MX"
+}, {
+  "name" : "Uruguay",
+  "symbol" : "UY"
+}, {
+  "name" : "Brazil",
+  "symbol" : "BR"
+}, {
+  "name" : "Bolivia",
+  "symbol" : "BO"
+}, {
+  "name" : "Peru",
+  "symbol" : "PE"
+}, {
+  "name" : "Colombia",
+  "symbol" : "CO"
+}, {
+  "name" : "Panama",
+  "symbol" : "PA"
+}, {
+  "name" : "Costa Rica",
+  "symbol" : "CR"
+}, {
+  "name" : "Nicaragua",
+  "symbol" : "NI"
+}, {
+  "name" : "Honduras",
+  "symbol" : "HN"
+}, {
+  "name" : "El Salvador",
+  "symbol" : "SV"
+}, {
+  "name" : "Guatemala",
+  "symbol" : "GT"
+}, {
+  "name" : "Belize",
+  "symbol" : "BZ"
+}, {
+  "name" : "Venezuela",
+  "symbol" : "VE"
+}, {
+  "name" : "Guyana",
+  "symbol" : "GY"
+}, {
+  "name" : "Suriname",
+  "symbol" : "SR"
+}, {
+  "name" : "France",
+  "symbol" : "FR"
+}, {
+  "name" : "Ecuador",
+  "symbol" : "EC"
+}, {
+  "name" : "Puerto Rico",
+  "symbol" : "PR"
+}, {
+  "name" : "Jamaica",
+  "symbol" : "JM"
+}, {
+  "name" : "Cuba",
+  "symbol" : "CU"
+}, {
+  "name" : "Zimbabwe",
+  "symbol" : "ZW"
+}, {
+  "name" : "Botswana",
+  "symbol" : "BW"
+}, {
+  "name" : "Namibia",
+  "symbol" : "NA"
+}, {
+  "name" : "Senegal",
+  "symbol" : "SN"
+}, {
+  "name" : "Mali",
+  "symbol" : "ML"
+}, {
+  "name" : "Mauritania",
+  "symbol" : "MR"
+}, {
+  "name" : "Benin",
+  "symbol" : "BJ"
+}, {
+  "name" : "Niger",
+  "symbol" : "NE"
+}, {
+  "name" : "Nigeria",
+  "symbol" : "NG"
+}, {
+  "name" : "Cameroon",
+  "symbol" : "CM"
+}, {
+  "name" : "Togo",
+  "symbol" : "TG"
+}, {
+  "name" : "Ghana",
+  "symbol" : "GH"
+}, {
+  "name" : "Guinea",
+  "symbol" : "GN"
+}, {
+  "name" : "Guinea-Bissau",
+  "symbol" : "GW"
+}, {
+  "name" : "Liberia",
+  "symbol" : "LR"
+}, {
+  "name" : "Sierra Leone",
+  "symbol" : "SL"
+}, {
+  "name" : "Burkina Faso",
+  "symbol" : "BF"
+}, {
+  "name" : "Central African Republic",
+  "symbol" : "CF"
+}, {
+  "name" : "Republic of the Congo",
+  "symbol" : "CG"
+}, {
+  "name" : "Gabon",
+  "symbol" : "GA"
+}, {
+  "name" : "Equatorial Guinea",
+  "symbol" : "GQ"
+}, {
+  "name" : "Zambia",
+  "symbol" : "ZM"
+}, {
+  "name" : "Malawi",
+  "symbol" : "MW"
+}, {
+  "name" : "Mozambique",
+  "symbol" : "MZ"
+}, {
+  "name" : "Eswatini",
+  "symbol" : "SZ"
+}, {
+  "name" : "Angola",
+  "symbol" : "AO"
+}, {
+  "name" : "Burundi",
+  "symbol" : "BI"
+}, {
+  "name" : "Israel",
+  "symbol" : "IL"
+}, {
+  "name" : "Lebanon",
+  "symbol" : "LB"
+}, {
+  "name" : "Madagascar",
+  "symbol" : "MG"
+}, {
+  "name" : "Palestine",
+  "symbol" : "PS"
+}, {
+  "name" : "The Gambia",
+  "symbol" : "GM"
+}, {
+  "name" : "Tunisia",
+  "symbol" : "TN"
+}, {
+  "name" : "Algeria",
+  "symbol" : "DZ"
+}, {
+  "name" : "Jordan",
+  "symbol" : "JO"
+}, {
+  "name" : "United Arab Emirates",
+  "symbol" : "AE"
+}, {
+  "name" : "Qatar",
+  "symbol" : "QA"
+}, {
+  "name" : "Kuwait",
+  "symbol" : "KW"
+}, {
+  "name" : "Iraq",
+  "symbol" : "IQ"
+}, {
+  "name" : "Oman",
+  "symbol" : "OM"
+}, {
+  "name" : "Vanuatu",
+  "symbol" : "VU"
+}, {
+  "name" : "Cambodia",
+  "symbol" : "KH"
+}, {
+  "name" : "Thailand",
+  "symbol" : "TH"
+}, {
+  "name" : "Lao PDR",
+  "symbol" : "LA"
+}, {
+  "name" : "Myanmar",
+  "symbol" : "MM"
+}, {
+  "name" : "Vietnam",
+  "symbol" : "VN"
+}, {
+  "name" : "Dem. Rep. Korea",
+  "symbol" : "KP"
+}, {
+  "name" : "Republic of Korea",
+  "symbol" : "KR"
+}, {
+  "name" : "Mongolia",
+  "symbol" : "MN"
+}, {
+  "name" : "India",
+  "symbol" : "IN"
+}, {
+  "name" : "Bangladesh",
+  "symbol" : "BD"
+}, {
+  "name" : "Bhutan",
+  "symbol" : "BT"
+}, {
+  "name" : "Nepal",
+  "symbol" : "NP"
+}, {
+  "name" : "Pakistan",
+  "symbol" : "PK"
+}, {
+  "name" : "Afghanistan",
+  "symbol" : "AF"
+}, {
+  "name" : "Tajikistan",
+  "symbol" : "TJ"
+}, {
+  "name" : "Kyrgyzstan",
+  "symbol" : "KG"
+}, {
+  "name" : "Turkmenistan",
+  "symbol" : "TM"
+}, {
+  "name" : "Iran",
+  "symbol" : "IR"
+}, {
+  "name" : "Syria",
+  "symbol" : "SY"
+}, {
+  "name" : "Armenia",
+  "symbol" : "AM"
+}, {
+  "name" : "Sweden",
+  "symbol" : "SE"
+}, {
+  "name" : "Belarus",
+  "symbol" : "BY"
+}, {
+  "name" : "Ukraine",
+  "symbol" : "UA"
+}, {
+  "name" : "Poland",
+  "symbol" : "PL"
+}, {
+  "name" : "Austria",
+  "symbol" : "AT"
+}, {
+  "name" : "Hungary",
+  "symbol" : "HU"
+}, {
+  "name" : "Moldova",
+  "symbol" : "MD"
+}, {
+  "name" : "Romania",
+  "symbol" : "RO"
+}, {
+  "name" : "Lithuania",
+  "symbol" : "LT"
+}, {
+  "name" : "Latvia",
+  "symbol" : "LV"
+}, {
+  "name" : "Estonia",
+  "symbol" : "EE"
+}, {
+  "name" : "Germany",
+  "symbol" : "DE"
+}, {
+  "name" : "Bulgaria",
+  "symbol" : "BG"
+}, {
+  "name" : "Greece",
+  "symbol" : "GR"
+}, {
+  "name" : "Turkey",
+  "symbol" : "TR"
+}, {
+  "name" : "Albania",
+  "symbol" : "AL"
+}, {
+  "name" : "Croatia",
+  "symbol" : "HR"
+}, {
+  "name" : "Switzerland",
+  "symbol" : "CH"
+}, {
+  "name" : "Luxembourg",
+  "symbol" : "LU"
+}, {
+  "name" : "Belgium",
+  "symbol" : "BE"
+}, {
+  "name" : "Netherlands",
+  "symbol" : "NL"
+}, {
+  "name" : "Portugal",
+  "symbol" : "PT"
+}, {
+  "name" : "Spain",
+  "symbol" : "ES"
+}, {
+  "name" : "Ireland",
+  "symbol" : "IE"
+}, {
+  "name" : "New Caledonia",
+  "symbol" : "NC"
+}, {
+  "name" : "Solomon Islands",
+  "symbol" : "SB"
+}, {
+  "name" : "New Zealand",
+  "symbol" : "NZ"
+}, {
+  "name" : "Australia",
+  "symbol" : "AU"
+}, {
+  "name" : "Sri Lanka",
+  "symbol" : "LK"
+}, {
+  "name" : "China",
+  "symbol" : "CN"
+}, {
+  "name" : "Taiwan",
+  "symbol" : "TW"
+}, {
+  "name" : "Italy",
+  "symbol" : "IT"
+}, {
+  "name" : "Denmark",
+  "symbol" : "DK"
+}, {
+  "name" : "United Kingdom",
+  "symbol" : "GB"
+}, {
+  "name" : "Iceland",
+  "symbol" : "IS"
+}, {
+  "name" : "Azerbaijan",
+  "symbol" : "AZ"
+}, {
+  "name" : "Georgia",
+  "symbol" : "GE"
+}, {
+  "name" : "Philippines",
+  "symbol" : "PH"
+}, {
+  "name" : "Malaysia",
+  "symbol" : "MY"
+}, {
+  "name" : "Brunei Darussalam",
+  "symbol" : "BN"
+}, {
+  "name" : "Slovenia",
+  "symbol" : "SI"
+}, {
+  "name" : "Finland",
+  "symbol" : "FI"
+}, {
+  "name" : "Slovakia",
+  "symbol" : "SK"
+}, {
+  "name" : "Czech Republic",
+  "symbol" : "CZ"
+}, {
+  "name" : "Eritrea",
+  "symbol" : "ER"
+}, {
+  "name" : "Japan",
+  "symbol" : "JP"
+}, {
+  "name" : "Paraguay",
+  "symbol" : "PY"
+}, {
+  "name" : "Yemen",
+  "symbol" : "YE"
+}, {
+  "name" : "Saudi Arabia",
+  "symbol" : "SA"
+}, {
+  "name" : "Northern Cyprus",
+  "symbol" : "CYP"
+}, {
+  "name" : "Cyprus",
+  "symbol" : "CY"
+}, {
+  "name" : "Morocco",
+  "symbol" : "MA"
+}, {
+  "name" : "Egypt",
+  "symbol" : "EG"
+}, {
+  "name" : "Libya",
+  "symbol" : "LY"
+}, {
+  "name" : "Ethiopia",
+  "symbol" : "ET"
+}, {
+  "name" : "Djibouti",
+  "symbol" : "DJ"
+}, {
+  "name" : "Somaliland",
+  "symbol" : "SOM"
+}, {
+  "name" : "Uganda",
+  "symbol" : "UG"
+}, {
+  "name" : "Rwanda",
+  "symbol" : "RW"
+}, {
+  "name" : "Bosnia and Herzegovina",
+  "symbol" : "BA"
+}, {
+  "name" : "Macedonia",
+  "symbol" : "MK"
+}, {
+  "name" : "Serbia",
+  "symbol" : "RS"
+}, {
+  "name" : "Montenegro",
+  "symbol" : "ME"
+}, {
+  "name" : "Kosovo",
+  "symbol" : "XK"
+}, {
+  "name" : "Trinidad and Tobago",
+  "symbol" : "TT"
+}, {
+  "name" : "South Sudan",
+  "symbol" : "SS"
+} ]
